@@ -1,0 +1,5 @@
+제끔 어려운 듯..
+헷갈려..
+
+깃허브 서버에서 만든 repository를 불러올 때는 'clone'으로 할 것.
+깃허브 데스크탑에서 repository를 만들 때는 'create'
